@@ -20,3 +20,8 @@ npm run dev
 ```
 
 Після `npm run build` готова сторінка буде в папці `dist`.
+
+## Посилання
+
+- GitHub Pages: https://denchuhuiev-lgtm.github.io/home-work-34-webpack/
+- Код у репозиторії: https://github.com/denchuhuiev-lgtm/home-work-34-webpack
